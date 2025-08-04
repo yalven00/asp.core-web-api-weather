@@ -1,0 +1,19 @@
+[
+  {
+    "ContainingType": "WebApplicationWeather.Controllers.WeatherForecastWithOpenWeatherController",
+    "Method": "GetWeatherByCity",
+    "RelativePath": "api/WeatherForecastWithOpenWeather/city/{cityName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cityName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "GetWeatherByCity"
+  }
+]

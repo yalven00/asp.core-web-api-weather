@@ -1,0 +1,33 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "WebApplicationWeather",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/WeatherForecastWithOpenWeather/city/{cityName}": {
+      "get": {
+        "tags": [
+          "WeatherForecastWithOpenWeather"
+        ],
+        "operationId": "GetWeatherByCity",
+        "parameters": [
+          {
+            "name": "cityName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

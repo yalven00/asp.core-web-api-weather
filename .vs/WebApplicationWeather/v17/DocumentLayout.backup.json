@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexa\\source\\repos\\WebApplicationWeather\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32DD6A95-147C-4DAC-9812-BFA07D6FFE12}|WebApplicationWeather\\WebApplicationWeather.csproj|c:\\users\\alexa\\source\\repos\\webapplicationweather\\webapplicationweather\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32DD6A95-147C-4DAC-9812-BFA07D6FFE12}|WebApplicationWeather\\WebApplicationWeather.csproj|solutionrelative:webapplicationweather\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\source\\repos\\WebApplicationWeather\\WebApplicationWeather\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebApplicationWeather\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\alexa\\source\\repos\\WebApplicationWeather\\WebApplicationWeather\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebApplicationWeather\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T19:47:22.498Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
